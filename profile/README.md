@@ -26,6 +26,7 @@ Com mais de **15 anos de experiência prática**, apoiamos empresas na moderniza
 ### Contato Oficial
 
 - **Site:** [jirehdev.com.br](https://jirehdev.com.br)
+- **LinkedIn:** [linkedin.com/company/jirehdev](https://www.linkedin.com/company/jirehdev)
 - **E-mail:** contato@jirehdev.com.br
 - **WhatsApp:** [(11) 92750-9268](https://wa.me/5511927509268)
 - **Localização:** São Paulo, SP — Brasil
